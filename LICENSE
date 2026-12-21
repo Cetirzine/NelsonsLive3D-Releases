@@ -1,0 +1,121 @@
+Nelson's Live3D 专有软件许可协议
+版本 1.0，2026-12-21
+
+Copyright (c) 2026 Nelson's Live3D 著作权人。保留一切权利。
+
+本软件是专有软件，不是开源软件。安装、复制或使用本软件，即表示你接受本协议的
+全部条款。不接受的，不得安装或使用，并应删除已有的全部副本。
+
+
+1. 定义
+
+“本软件”指以 Nelson's Live3D 名义提供的程序、更新、内置模型和数据、着色器、
+示例场景、图标和文档，以及本仓库中的全部内容。“权利人”指本软件的著作权人。
+“账号”指经权利人发放的 Key 注册、用于登录本软件的账号。
+
+
+2. 有限许可
+
+在你遵守本协议的前提下，权利人授予你一项有限的、非独占的、不可转让的、不可再
+许可的、可随时撤销的许可，仅允许你：
+
+  (a) 从权利人指定的渠道下载本软件，安装在你本人拥有或控制的设备上；
+  (b) 使用你自己的有效账号，以未经修改的可执行形式运行本软件；
+  (c) 为上述用途保留合理数量的安装包备份。
+
+本协议没有明确授予的权利，全部由权利人保留。本软件是许可使用，不是出售。
+
+
+3. 禁止的行为
+
+未经权利人事先书面同意，你不得自行或协助他人：
+
+  (a) 复制、发布、镜像、出售、出租、出借、再许可或以其他方式分发本软件的全部
+      或任何部分，包括安装包、内置模型、数据和着色器；
+  (b) 修改、翻译、改编本软件，或制作其衍生作品；
+  (c) 反向工程、反编译、反汇编，或以其他方式获取本软件的源代码、算法、模型
+      权重、数据格式或通信协议；
+  (d) 从本软件中提取模型、权重、着色器、素材或其他组成部分，单独使用；
+  (e) 绕过、破解、关闭或干扰登录、Key、更新、签名校验等保护措施，或制作、
+      传播用于这些目的的工具；
+  (f) 共享、转让、出售账号或 Key，或冒用他人账号；
+  (g) 攻击、扫描账号服务，或以自动化方式大量访问账号服务；
+  (h) 将本软件或其组成部分用于开发竞争产品，或用于训练、微调、蒸馏、评测
+      机器学习模型；
+  (i) 去除或更改著作权声明、商标、许可文本或其他权利标识；
+  (j) 将本软件用于违法活动，或用于冒充、骚扰、欺诈他人；
+  (k) 使用 Nelson's Live3D 的名称或图标，使人误以为你的产品或服务与权利人有关。
+
+
+4. 你的内容
+
+你提供的模型、场景、图片和音频，仍归你或原权利人所有，你应当确保自己有权使用
+它们。你可以将本软件输出的画面、截图和录像用于直播、视频和其他创作，包括有收益
+的创作。这项许可不包括本软件自身的任何组成部分。本软件自带的示例场景可以出现在
+上述画面中，但场景文件本身不得另行分发。
+
+
+5. 本仓库和 GitHub
+
+本仓库公开可见，仅为了提供安装包、说明和问题反馈。公开可见不构成开源许可，也不
+构成任何默示许可。除 GitHub 服务条款规定的、在 GitHub 上查看和分叉（fork）公开
+内容的权利以外，不授予其他权利。
+
+
+6. 第三方组件
+
+本软件包含第三方组件，它们遵循各自的许可证，许可文本随安装包附带。本协议不限制
+这些许可证赋予你的权利。两者就某个第三方组件有冲突的，以该组件的许可证为准。
+
+
+7. 账号、联网和更新
+
+本软件需要联网验证账号。权利人可以更新、更改、暂停或终止本软件、账号服务或其中
+的功能，也可以停用违反本协议的账号。本软件可以检查、下载更新，权利人可以要求
+安装更新后才能继续使用。
+
+
+8. 终止
+
+你违反本协议任何条款的，许可自动终止，无需另行通知。权利人也可以随时撤销许可。
+许可终止后，你必须停止使用本软件，并删除全部副本。第 3、4、6、9、10、11 条在
+终止后继续有效。
+
+
+9. 不提供担保
+
+在适用法律允许的最大范围内，本软件按“现状”提供，不作任何明示或默示的担保，包括
+对适销性、特定用途适用性、不侵权、不中断或没有错误的担保。
+
+
+10. 责任限制
+
+在适用法律允许的最大范围内，权利人不对因使用或无法使用本软件造成的任何间接、
+附带、特殊或后果性损失负责，包括直播中断、数据丢失和收益损失。本协议不排除或
+限制依法不得排除或限制的责任。
+
+
+11. 其他
+
+本协议适用中华人民共和国法律，不适用其冲突法规则。任何条款被认定无效的，不影响
+其余条款。权利人没有行使某项权利的，不视为放弃。适用法律赋予你的、不得通过合同
+排除的权利，不受本协议影响。本协议以中文文本为准，下面的英文摘要仅供参考。
+
+
+----------------------------------------------------------------------------
+English summary (for reference only; the Chinese text governs)
+
+Nelson's Live3D is proprietary software. All rights reserved. You are granted
+a limited, non-exclusive, non-transferable, non-sublicensable and revocable
+license to install and run unmodified copies obtained from the official
+channel, using your own valid account. You may not copy for or distribute to
+others, sell, rent, sublicense, modify, reverse engineer, decompile, extract
+components from, or circumvent the protections of the software, share accounts
+or keys, or use the software to build competing products or to train machine
+learning models. You may use the video, screenshots and recordings you produce
+with it, including commercially. Public visibility of this repository does not
+make it open source and grants no additional rights beyond those required by
+the GitHub Terms of Service. Third-party components remain under their own
+licenses, which this agreement does not restrict. The software is provided
+"AS IS", without warranty of any kind, and liability is excluded to the
+maximum extent permitted by law.

@@ -1,0 +1,11 @@
+# 这个仓库是公开的，只放说明、协议和发布记录。源码、模型和安装包都不进 git。
+# 默认忽略所有文件，要公开新文件时先在这里逐个加上。
+/*
+!/.gitignore
+!/.github/
+!/README.md
+!/LICENSE
+!/CHANGELOG.md
+!/images/
+/images/*
+!/images/*.jpg

@@ -1,0 +1,33 @@
+name: 反馈问题
+description: 软件出错、画面不对或用起来不顺手
+body:
+  - type: markdown
+    attributes:
+      value: 这里的内容所有人都能看到。请不要上传 VRM 模型、密码、Key、设置文件，或露脸的录像和截图。
+  - type: dropdown
+    id: system
+    attributes:
+      label: 系统
+      options: [macOS, Windows]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: 软件版本和系统版本
+      placeholder: 例如 0.1.0，macOS 15.2，M4
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 怎么操作会出现
+      placeholder: 一步一步写，越具体越好
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: 实际看到了什么，本来应该怎样
+    validations:
+      required: true

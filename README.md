@@ -30,7 +30,7 @@
 
 ## 安装
 
-正式版发布后，在 [Releases](../../releases/latest) 下载：
+在 [Releases](https://github.com/Cetirzine/NelsonsLive3D-Releases/releases/latest) 下载适合你系统的最新版本。
 
 | 系统 | 文件 |
 |---|---|
@@ -42,6 +42,8 @@
 ```bash
 shasum -a 256 -c SHA256SUMS.txt --ignore-missing
 ```
+
+**Mac 首次打开**　先将 App 拖到「应用程序」，再尝试打开。如果系统提示无法验证开发者，请先核实下载来源和校验值。确认信任该版本后，可按 [Apple 的说明](https://support.apple.com/zh-cn/guide/mac-help/mh40616/mac)，在「系统设置 → 隐私与安全」中为这个 App 选择「仍要打开」。若提示文件损坏或含有恶意软件，请停止安装。
 
 ## 第一次使用
 

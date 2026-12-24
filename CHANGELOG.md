@@ -2,6 +2,15 @@
 
 版本号采用 `主版本.次版本.修订号`，每个正式版本对应一个 `v版本号` 标签和一个 [Release](../../releases)。
 
+## [0.2.0](https://github.com/Cetirzine/NelsonsLive3D-Releases/releases/tag/v0.2.0) · 2026-12-24
+
+- 画面更省显卡，画质可以自动选、选预设或逐项调，没人看时停止绘制。
+- 新增素材库，添加文件夹后角色和直播间自动入库。
+- 录像支持 HEVC 压缩并保留透明信息。
+- 表情可以单独补录、微调和导出，暗光下的面部更稳，换表情更平滑。
+- Windows 的面部识别优先使用 NPU，可在面板里安装缺少的组件。
+- 设置点了立即生效，打开软件后自动连接引擎。
+
 ## [0.1.0](https://github.com/Cetirzine/NelsonsLive3D-Releases/releases/tag/v0.1.0) · 2026-12-21
 
 首个公开版，适用于 Windows 11 x64 和搭载 Apple 芯片的 macOS 14 及以上版本。

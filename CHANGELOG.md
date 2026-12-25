@@ -2,6 +2,15 @@
 
 版本号采用 `主版本.次版本.修订号`，每个正式版本对应一个 `v版本号` 标签和一个 [Release](../../releases)。
 
+## [0.3.0](https://github.com/Cetirzine/NelsonsLive3D-Releases/releases/tag/v0.3.0) · 2026-12-25
+
+- 新增直播 UI，弹幕、礼物和醒目留言直接画进画面，支持哔哩哔哩、Twitch、YouTube 和 Kick。
+- 新增场景，环境、机位、灯光、道具和直播 UI 一键切换，可以导出分享。
+- 换了新的表情和口型识别，转头和嘴部更稳。教过的口型需要重新教，摆头训练已取消。
+- 界面重新整理，换了新图标和启动动画，新增关于页。
+- 检查更新直接读取发布页，不再容易遇到 GitHub 访问限制。
+- 修复 Windows 选择空文件夹安装时退出的问题。
+
 ## [0.2.0](https://github.com/Cetirzine/NelsonsLive3D-Releases/releases/tag/v0.2.0) · 2026-12-24
 
 - 画面更省显卡，画质可以自动选、选预设或逐项调，没人看时停止绘制。

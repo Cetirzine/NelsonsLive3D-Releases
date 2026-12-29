@@ -2,6 +2,15 @@
 
 版本号采用 `主版本.次版本.修订号`，每个正式版本对应一个 `v版本号` 标签和一个 [Release](../../releases)。
 
+## [0.3.1](https://github.com/Cetirzine/NelsonsLive3D-Releases/releases/tag/v0.3.1) · 2026-12-29
+
+- 新增一镜到底，换场景时镜头和直播组件平滑移动到新位置。自带的五套风格默认使用。
+- 新增跟随 OBS 切换场景，默认关闭。
+- 角色的装扮可以分别开关，待机姿势可以换成 .vrma 文件，每个角色单独记住。
+- 录像可以选 MP4。
+- 减少转头时多余的点头和面部抽动。
+- 修复拖动滑条、输入文字和取色时被中途打断的问题。
+
 ## [0.3.0](https://github.com/Cetirzine/NelsonsLive3D-Releases/releases/tag/v0.3.0) · 2026-12-25
 
 - 新增直播 UI，弹幕、礼物和醒目留言直接画进画面，支持哔哩哔哩、Twitch、YouTube 和 Kick。
